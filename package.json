@@ -1,0 +1,17 @@
+{
+  "name": "linda-guard",
+  "version": "0.1.0",
+  "description": "Small, dependency-free guardrails for customer chatbots: catch leaked Kenyan personal data and credentials in replies, and strip hidden instructions from content before the model reads it.",
+  "type": "module",
+  "main": "index.js",
+  "exports": "./index.js",
+  "bin": { "linda": "cli.js" },
+  "files": ["index.js", "cli.js", "README.md", "LICENSE"],
+  "scripts": { "test": "node --test test.js" },
+  "engines": { "node": ">=18" },
+  "keywords": ["llm", "chatbot", "guardrails", "prompt-injection", "pii", "kenya", "m-pesa", "ai-safety", "owasp-llm"],
+  "author": "Levis Okoth Otieno",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/manted1/linda-guard.git" },
+  "homepage": "https://github.com/manted1/linda-guard#readme"
+}
